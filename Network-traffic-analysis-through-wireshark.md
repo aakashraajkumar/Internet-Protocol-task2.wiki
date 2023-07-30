@@ -2,30 +2,105 @@
 
 
 
-1.**Understand PING and document it, then answer the following question: **
+1.**Understand PING and document it, then answer the following question.**
 
    **a.** Use ping  on google.com and document your results on the output you received. [Find the IP address, Time to live value, and round-trip time 
           value from the results you got].   
 
-               **IP address**: 			2404:6800:4002:82c::200e
-               **Time to live value**:
-               **Round-trip time value**:	Max:216ms/Min:131ms
+               IP address:	      2404:6800:4002:82c::200e
+               Time to live value:
+               Round-trip time value: Max:216ms/Min:131ms
    
-![Screenshot (28)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/0d1aa9fa-8646-4f2f-9a75-a78863187734)
+  ![Screenshot (28)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/2d2353c0-2be9-4a1a-8a30-339906c1d77f)
 
    **b.** By default, ping will send 4 packets to check the details, here you must send 8 packets to check the output over google.com. Explain the 
           purpose of doing it. 
 
-Generally the ping command sends 4 (Internet Control Message Protocol) echo request packets to the destination and waits for their corresponding replies.This is sufficient for basic network connectivity checking and latency measurement. In some scenarios sending more packet might be beneficial in,
-Getting statistical accuracy.
-Ensuring Network stability.
-Packet Loss Detection.
-Load Balancing and Testing.
-Round trip time variability.
+                Generally the ping command sends 4 (Internet Control Message Protocol) echo request packets to the destination and waits for their 
+          corresponding replies.This is sufficient for basic network connectivity checking and latency measurement. In some scenarios sending more packet 
+          might be beneficial in,
+                  1.Getting statistical accuracy.
+                  2.Ensuring Network stability.
+                  3.Packet Loss Detection.
+                  4.Load Balancing and Testing.
+                  5.Round trip time variability.
 
+  ![Screenshot (31)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/aaf66373-48f7-4eab-be8e-3cea2915cee1)
+
+   **c.** Ping your local host. Explain the purpose of doing it. 
+
+	Pinging localhost helps in network troubleshooting. The local address is a loopback address which allows the host to communicatee with itself. 
+     This is beneficial in,
+                 1.verifying host's network stack of operating system.
+                 2.checks ICMP traffic within the system. Failure indicates the problem in local firewall or configurations.
+                 3.Verifying TCP/IP configurations.
+                 4.For a quick check of network applications or service.
+               
+  ![Screenshot (30)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/9c4c5615-cb98-4406-90c1-864ea1051cff)
+
+**2.** **Read the Unix manual page for traceroute OR help for tracert. Describe the three things that you found most useful in the result.**
+   
+       **Tracert** is a network diagnostic tool in windows.
+       1.It shows the path that packet takes from the localhost to remote destination host along with their names and Ip address.
+       2.By analyzing the ip address of the intermediate we can approximate the geolocation of the hops.
+       3.It provides the no.of.hops and Round trip time of each hop. This helps us to detect latency issues.
+  **a.**  
+  ![Screenshot (32)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/946226d1-b4c6-48da-9f19-c0fce25cf80f)
+
+  **b.**
+  ![Screenshot (34)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/9485c9f4-9806-4f8b-a4bd-b887310e2264)
+
+      1.My machine was 14 hops away from google.com.
+      2.In the below image the TTL and ip addresses are different. That is because of the change in route, which packets may take. This difference based 
+        on network topology,traffic in that route or due to the hops that drop packets so often and so on.
+
+  ![Screenshot (35)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/951fb823-c639-4f5e-a04e-096ed1860907)
+
+**3. You have to read about NETSTAT from the manual page or help, before answering the below  questions:**
+       
+**a.**Use netstat to display information about the routing table.
+   
+  ![Screenshot (36)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/924def4a-695a-4a88-a7e5-f5e77f5ed3cd)
+
+  ![Screenshot (37)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/5a83c424-bfbd-40ee-9831-6fea7a02f8c4)
+
+**b.** Use netstat to display about ethernet statistics.
+   
+  ![Screenshot (38)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/de59a7b1-9858-4a98-b355-12d7ef09e655)
+
+**4. What is the purpose of NSLOOKUP? Answer the following questions below:**
+
+**a.** Use nslookup to find out the internet address of the domain amrita.edu.
+
+  ![Screenshot (39)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/b81678d4-7268-4173-a3d5-11fe1f6c6594)
+
+**b.** What is the mail exchanger for the domain google.com.
+  
+  ![Screenshot (40)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/f2955ef8-4188-4d34-b337-c60702fc9080)
+
+**c.** What is the name server for amrita.edu
+  
+  ![Screenshot (41)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/90bae335-f0e9-4092-81c2-71a94b44084a)
+
+**5. What is ARP and RARP?**
+        
+         ARP(Address Resolution Protocol) and RARP(Reverse address resolution protocol) are two different protocols to map two different addresses in 
+     network. ARP is used to resolve IP addresses to MAC addresses and RARP is complete opposite. It is used to resolve IP addresses from MAC addresses.
+
+**a.** Use arp command to find the gateway address and host systems hardware address.
+
+  ![Screenshot (42)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/37d82c32-c2b4-4e48-8633-b8422d219bc6)
+
+**b.** How do you find the arp entries for a particular interface?
+
+  ![Screenshot (43)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/cafd4947-19a1-45fa-8e0c-2a1508fbb099)
+
+**c.** How do delete an arp entry?
+
+  ![Screenshot (44)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/c693e5a7-7540-4072-8d98-b5c50fe9ffc5)
+
+**d.** How do you add and arp entry in arpcache?
+
+  By using the command **arp -s ip-address MAC-address**
   
 
-
-c.Ping your local host. Explain the purpose of doing it. 
-
-	Pinging localhost helps in network troubleshooting.
