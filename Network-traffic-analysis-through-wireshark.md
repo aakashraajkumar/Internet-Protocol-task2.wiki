@@ -97,7 +97,7 @@
 
 **c.** How do delete an arp entry?
 
-  ![Screenshot (44)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/c693e5a7-7540-4072-8d98-b5c50fe9ffc5)
+![Screenshot (44)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/21c5cab2-e0d8-45ac-a157-049d190490ab)
 
 **d.** How do you add and arp entry in arpcache?
 
