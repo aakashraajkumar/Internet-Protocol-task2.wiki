@@ -146,8 +146,19 @@
 **a.**  Analyze the traffic and find those conversations and extract the sensitive information in 
 it. 
 
+Hi..Hello customer support team, this is sashi here.I would like the password to clear this level.could you help in that.Okay and Don't share the password to anyone.Sure.L as in lastofus I as in Igenic M as in mass effect B as in battlefield O as in outlast.Thank you.Thank you.
+
+![Screenshot (52)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/c543f85f-add2-4cb0-9ebd-cf755eeed1a0)
 
 
 **b.** Find the call-ID when the status of the call is ringing.
 
 ![Screenshot (51)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/20002ded-9b63-4c3b-8fd8-9a8c6309331a)
+
+**4. On further investigation, you have a suspect on some wireless device communications. List out the Bluetooth devices communications from this traffic and find the details about native Bluetooth adapter.**\
+
+![Screenshot (53)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/86e0dc3f-a032-4899-8553-3030399e1d6d)
+
+**a.** Analyze the captured WPA handshake from this traffic and report in detail about it to your administrator.
+
+
