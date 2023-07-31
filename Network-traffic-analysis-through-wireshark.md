@@ -103,4 +103,30 @@
 
   By using the command **arp -s ip-address MAC-address**
   
+**7.
+ 
+1.You, as a SOC analyst noted that someone tried to send information (PING) to unknown IP address, and you are suspecting some malicious information might transferred in it. Analyze the traffic file.**
+
+**a.** Find the data transferred.
+        
+           Data: 7061737321402324
+![Screenshot (45)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/7adc0f67-798e-4e71-a096-bbd78927a3b7)
+
+**b.** Find the source and destination IP of that log.
+
+            Source:192.168.31.89         Destination:192.168.31.16
+            Source:192.168.31.16         Destination:192.168.31.89
+
+![Screenshot (45)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/e79264b2-5d8a-47eb-b0a6-85408fc7ec44)
+
+**c.** Find the Data length (Bytes) and verify the checksum status on destination.
+
+            Data length: 8 bytes.
+        checksum status: Good.
+
+![Screenshot (47)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/a11476a3-e9d1-4520-82c8-31f03530e769)
+
+
+
+
 
