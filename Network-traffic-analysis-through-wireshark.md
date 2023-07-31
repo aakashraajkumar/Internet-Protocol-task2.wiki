@@ -103,9 +103,7 @@
 
   By using the command **arp -s ip-address MAC-address**
   
-**7.
- 
-1.You, as a SOC analyst noted that someone tried to send information (PING) to unknown IP address, and you are suspecting some malicious information might transferred in it. Analyze the traffic file.**
+**7(1).You, as a SOC analyst noted that someone tried to send information (PING) to unknown IP address, and you are suspecting some malicious information might transferred in it. Analyze the traffic file.**
 
 **a.** Find the data transferred.
         
@@ -127,6 +125,29 @@
 ![Screenshot (47)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/a11476a3-e9d1-4520-82c8-31f03530e769)
 
 
+**7(2). Now you have found that some kind of file has been downloaded by insider in unencrypted web traffic. Your task is to**
+
+**a.** Find the name and type of file.
+
+![Screenshot (50)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/dca3e126-e203-4ed5-92e0-4b810b32c818)
+
+**b.**Export that file from that web traffic, then analyze the file for any secret information.
+
+![Screenshot (49)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/b1463762-dc45-4807-a0f9-dba7f09a231a)
+
+**c.** Find the hostname in which the file is stored. 
+
+        Host Name:192.168.31.67
+
+![Screenshot (49)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/b1463762-dc45-4807-a0f9-dba7f09a231a)
+
+**7(3). Based upon their activities, auditing team has started investigation against them and found that the insider passed some sensitive information via call to someone. The traffic has been captured.**
+
+**a.**  Analyze the traffic and find those conversations and extract the sensitive information in 
+it. 
 
 
 
+**b.** Find the call-ID when the status of the call is ringing.
+
+![Screenshot (51)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/20002ded-9b63-4c3b-8fd8-9a8c6309331a)
