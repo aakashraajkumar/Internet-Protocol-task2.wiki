@@ -7,11 +7,11 @@
    **a.** Use ping  on google.com and document your results on the output you received. [Find the IP address, Time to live value, and round-trip time 
           value from the results you got].   
 
-               IP address:	      2404:6800:4002:82c::200e
-               Time to live value:
-               Round-trip time value: Max:216ms/Min:131ms
+               IP address:	      142.250.205.142
+               Time to live value:    110
+               Round-trip time value: Max:878ms/Min:78ms
    
-  ![Screenshot (28)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/2d2353c0-2be9-4a1a-8a30-339906c1d77f)
+![Screenshot 2023-08-01 074102](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/20f25e8a-0d7c-4b62-a2fc-53e3749bcdad)
 
    **b.** By default, ping will send 4 packets to check the details, here you must send 8 packets to check the output over google.com. Explain the 
           purpose of doing it. 
