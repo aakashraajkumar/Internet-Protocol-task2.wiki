@@ -167,6 +167,9 @@ Hi..Hello customer support team, this is sashi here.I would like the password to
 ![image](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/df7bbb72-1627-4f20-b3a8-9cf9732426c3)
 
 
+**c.**  Analyze the protocol level information transfer between wireless devices.
+
+![Screenshot (56)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/5863cd93-2e45-42fb-a2b3-0f3c77d1e307)
 
 
 
