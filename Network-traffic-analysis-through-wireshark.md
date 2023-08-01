@@ -160,5 +160,13 @@ Hi..Hello customer support team, this is sashi here.I would like the password to
 ![Screenshot (53)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/86e0dc3f-a032-4899-8553-3030399e1d6d)
 
 
+**b.**b. Geo locate all the endpoint of wireless devices. 
+
+![Screenshot (54)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/12479582-df82-4058-a166-f7348fd188b9)
+
+![image](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/df7bbb72-1627-4f20-b3a8-9cf9732426c3)
+
+
+
 
 
