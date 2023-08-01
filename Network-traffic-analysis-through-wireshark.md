@@ -159,6 +159,6 @@ Hi..Hello customer support team, this is sashi here.I would like the password to
 
 ![Screenshot (53)](https://github.com/aakashraajkumar/Internet-Protocol-task2/assets/73184652/86e0dc3f-a032-4899-8553-3030399e1d6d)
 
-**a.** Analyze the captured WPA handshake from this traffic and report in detail about it to your administrator.
+
 
 
